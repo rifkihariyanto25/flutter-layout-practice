@@ -1,28 +1,28 @@
-# Latihan Layout Flutter
+# Flutter Layout Practice
 
-Aplikasi Flutter berisi latihan penyusunan tata letak dan interaksi pengguna. Proyek ini merupakan tugas mata kuliah Aplikasi Berbasis Platform (ABP).
+A Flutter app for practicing layouts and user interaction. It was an assignment for the Platform-Based Applications (ABP) course.
 
-## Fitur
+## Features
 
-- Halaman beranda dengan daftar data bertanggal
-- Halaman geser menggunakan `PageView`
-- Halaman interaksi dengan input teks dan daftar data
+- Home page with a list of dated entries
+- Swipeable pages using `PageView`
+- Interaction page with text input and a data list
 
-## Teknologi
+## Tech Stack
 
-- Flutter (Dart SDK 2.18 sampai sebelum 3.0)
+- Flutter (Dart SDK 2.18 up to, but not including, 3.0)
 
-## Struktur Proyek
+## Project Structure
 
-| Lokasi | Isi |
+| Path | Contents |
 |---|---|
-| `lib/main.dart` | Halaman beranda |
-| `lib/page2.dart` | Halaman geser |
-| `lib/page3.dart` | Interaksi pengguna |
+| `lib/main.dart` | Home page |
+| `lib/page2.dart` | Swipeable pages |
+| `lib/page3.dart` | User interaction |
 
-## Cara Menjalankan
+## Getting Started
 
-Prasyarat: Flutter dengan Dart SDK yang sesuai.
+Prerequisites: Flutter with a compatible Dart SDK.
 
 ```bash
 git clone https://github.com/rifkihariyanto25/Simple-Layout-3.2.git
