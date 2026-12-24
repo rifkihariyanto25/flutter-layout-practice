@@ -1,16 +1,32 @@
-# tugassatu
+# Latihan Layout Flutter
 
-A new Flutter project.
+Aplikasi Flutter berisi latihan penyusunan tata letak dan interaksi pengguna. Proyek ini merupakan tugas mata kuliah Aplikasi Berbasis Platform (ABP).
 
-## Getting Started
+## Fitur
 
-This project is a starting point for a Flutter application.
+- Halaman beranda dengan daftar data bertanggal
+- Halaman geser menggunakan `PageView`
+- Halaman interaksi dengan input teks dan daftar data
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter (Dart SDK 2.18 sampai sebelum 3.0)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Struktur Proyek
+
+| Lokasi | Isi |
+|---|---|
+| `lib/main.dart` | Halaman beranda |
+| `lib/page2.dart` | Halaman geser |
+| `lib/page3.dart` | Interaksi pengguna |
+
+## Cara Menjalankan
+
+Prasyarat: Flutter dengan Dart SDK yang sesuai.
+
+```bash
+git clone https://github.com/rifkihariyanto25/Simple-Layout-3.2.git
+cd Simple-Layout-3.2
+flutter pub get
+flutter run
+```
