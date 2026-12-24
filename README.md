@@ -25,8 +25,8 @@ A Flutter app for practicing layouts and user interaction. It was an assignment 
 Prerequisites: Flutter with a compatible Dart SDK.
 
 ```bash
-git clone https://github.com/rifkihariyanto25/Simple-Layout-3.2.git
-cd Simple-Layout-3.2
+git clone https://github.com/rifkihariyanto25/flutter-layout-practice.git
+cd flutter-layout-practice
 flutter pub get
 flutter run
 ```
